@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hey there, I'm WalterBrownOne 🌊
 
-<!--
-**WalterBrownOne/WalterBrownOne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer · Building things on the web
 
-Here are some ideas to get you started:
+> Lifelong learner. | Backend engineer | Korean & Serbian | fermentation 🌊 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you interested in?**
+Mostly type systems and distributed systems.
+
+**What do you do outside of code?**
+Big on self-hosting. Usually outside when the weather cooperates.
+
+**What do you work with?**
+Scala, C, Go & Docker, TypeScript & Node.js, Java, TypeScript & Next.js, HTML & CSS.
